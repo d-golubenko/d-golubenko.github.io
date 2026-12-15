@@ -8,8 +8,8 @@ Daily totals, timezone **Asia/Shanghai**.
 |---|---|---:|
 | ai_bot | chatgpt-user | 7 |
 | ai_bot | perplexitybot | 1 |
-| other_bot | other_bot | 87 |
-| search_bot | bingbot | 19 |
+| other_bot | other_bot | 88 |
+| search_bot | bingbot | 20 |
 | search_bot | duckduckbot | 10 |
 | search_bot | googlebot | 1 |
 
